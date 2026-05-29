@@ -1,0 +1,12 @@
+{
+  "name": "receipt-parse",
+  "version": "1.0.0",
+  "description": "Multimodal receipt & invoice extraction to structured JSON/CSV, powered by Claude.",
+  "type": "module",
+  "scripts": {
+    "extract": "node src/extract.js",
+    "eval": "node evals/run.js",
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}

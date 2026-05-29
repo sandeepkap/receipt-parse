@@ -1,0 +1,12 @@
+node_modules/
+.env
+*.log
+
+# IntelliJ / JetBrains
+.idea/
+*.iml
+
+# eval input images (keep the .json labels)
+evals/cases/*.png
+evals/cases/*.jpg
+evals/cases/*.pdf
